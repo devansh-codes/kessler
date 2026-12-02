@@ -110,116 +110,161 @@
   "2026-239"
  ],
  "backfill_remaining": 266,
- "backfill_requests": {
-  "2026-12-01": 2
- },
+ "backfill_requests": {},
  "gcat_release": "1.8.9",
  "last_run": {
-  "network_calls": 14,
+  "network_calls": 34,
   "rows_new": {
    "f107_live": 3,
-   "gp_elements": 151,
-   "kp_live": 6,
-   "satcat": 15,
-   "space_weather": 1
+   "gcat_launches": 12,
+   "gcat_objects": 93,
+   "gp_elements": 142,
+   "kp_live": 9,
+   "satcat": 21,
+   "space_weather": 2
   },
-  "run_id": "20261201T024639Z-a37c9e",
-  "started_at": "2026-12-01T02:46:39+00:00",
+  "run_id": "20261202T031208Z-8177c0",
+  "started_at": "2026-12-02T03:12:08+00:00",
   "status": "partial",
   "tasks": [
-   {
-    "rows_new": {
-     "gp_elements": 13
-    },
-    "status": "ok",
-    "task": "gp_current:1988-078"
-   },
-   {
-    "status": "skipped (not due)",
-    "task": "gp_first:1988-078"
-   },
-   {
-    "status": "skipped (not due)",
-    "task": "gp_last:1988-078"
-   },
-   {
-    "status": "skipped (not due)",
-    "task": "satcat:1988-078"
-   },
-   {
-    "rows_new": {
-     "gp_elements": 8
-    },
-    "status": "ok",
-    "task": "gp_current:1981-043"
-   },
-   {
-    "status": "skipped (not due)",
-    "task": "gp_first:1981-043"
-   },
-   {
-    "status": "skipped (not due)",
-    "task": "gp_last:1981-043"
-   },
-   {
-    "status": "skipped (not due)",
-    "task": "satcat:1981-043"
-   },
-   {
-    "rows_new": {
-     "gp_elements": 17
-    },
-    "status": "ok",
-    "task": "gp_current:2025-112"
-   },
-   {
-    "status": "skipped (not due)",
-    "task": "gp_first:2025-112"
-   },
-   {
-    "status": "skipped (not due)",
-    "task": "gp_last:2025-112"
-   },
-   {
-    "status": "skipped (not due)",
-    "task": "satcat:2025-112"
-   },
    {
     "rows_new": {
      "gp_elements": 7
     },
     "status": "ok",
+    "task": "gp_current:1988-078"
+   },
+   {
+    "rows_new": {
+     "gp_elements": 0
+    },
+    "status": "ok",
+    "task": "gp_first:1988-078"
+   },
+   {
+    "rows_new": {
+     "gp_elements": 0
+    },
+    "status": "ok",
+    "task": "gp_last:1988-078"
+   },
+   {
+    "rows_new": {
+     "satcat": 0
+    },
+    "status": "ok",
+    "task": "satcat:1988-078"
+   },
+   {
+    "rows_new": {
+     "gp_elements": 10
+    },
+    "status": "ok",
+    "task": "gp_current:1981-043"
+   },
+   {
+    "rows_new": {
+     "gp_elements": 0
+    },
+    "status": "ok",
+    "task": "gp_first:1981-043"
+   },
+   {
+    "rows_new": {
+     "gp_elements": 0
+    },
+    "status": "ok",
+    "task": "gp_last:1981-043"
+   },
+   {
+    "rows_new": {
+     "satcat": 0
+    },
+    "status": "ok",
+    "task": "satcat:1981-043"
+   },
+   {
+    "rows_new": {
+     "gp_elements": 15
+    },
+    "status": "ok",
+    "task": "gp_current:2025-112"
+   },
+   {
+    "rows_new": {
+     "gp_elements": 0
+    },
+    "status": "ok",
+    "task": "gp_first:2025-112"
+   },
+   {
+    "rows_new": {
+     "gp_elements": 0
+    },
+    "status": "ok",
+    "task": "gp_last:2025-112"
+   },
+   {
+    "rows_new": {
+     "satcat": 0
+    },
+    "status": "ok",
+    "task": "satcat:2025-112"
+   },
+   {
+    "rows_new": {
+     "gp_elements": 6
+    },
+    "status": "ok",
     "task": "gp_current:2026-195"
    },
    {
-    "status": "skipped (not due)",
+    "rows_new": {
+     "gp_elements": 0
+    },
+    "status": "ok",
     "task": "gp_first:2026-195"
    },
    {
-    "status": "skipped (not due)",
+    "rows_new": {
+     "gp_elements": 0
+    },
+    "status": "ok",
     "task": "gp_last:2026-195"
    },
    {
-    "status": "skipped (not due)",
+    "rows_new": {
+     "satcat": 0
+    },
+    "status": "ok",
     "task": "satcat:2026-195"
    },
    {
     "rows_new": {
-     "gp_elements": 23
+     "gp_elements": 21
     },
     "status": "ok",
     "task": "gp_current:2025-271"
    },
    {
-    "status": "skipped (not due)",
+    "rows_new": {
+     "gp_elements": 0
+    },
+    "status": "ok",
     "task": "gp_first:2025-271"
    },
    {
-    "status": "skipped (not due)",
+    "rows_new": {
+     "gp_elements": 0
+    },
+    "status": "ok",
     "task": "gp_last:2025-271"
    },
    {
-    "status": "skipped (not due)",
+    "rows_new": {
+     "satcat": 0
+    },
+    "status": "ok",
     "task": "satcat:2025-271"
    },
    {
@@ -230,15 +275,24 @@
     "task": "gp_current:2014-058"
    },
    {
-    "status": "skipped (not due)",
+    "rows_new": {
+     "gp_elements": 0
+    },
+    "status": "ok",
     "task": "gp_first:2014-058"
    },
    {
-    "status": "skipped (not due)",
+    "rows_new": {
+     "gp_elements": 0
+    },
+    "status": "ok",
     "task": "gp_last:2014-058"
    },
    {
-    "status": "skipped (not due)",
+    "rows_new": {
+     "satcat": 0
+    },
+    "status": "ok",
     "task": "satcat:2014-058"
    },
    {
@@ -250,14 +304,14 @@
    },
    {
     "rows_new": {
-     "satcat": 15
+     "satcat": 21
     },
     "status": "ok",
     "task": "satcat_full"
    },
    {
     "rows_new": {
-     "space_weather": 1
+     "space_weather": 2
     },
     "status": "ok",
     "task": "space_weather"
@@ -270,61 +324,54 @@
    {
     "rows_new": {
      "f107_live": 3,
-     "kp_live": 6
+     "kp_live": 9
     },
     "status": "ok",
     "task": "swpc"
    },
    {
-    "status": "skipped (not due)",
+    "rows_new": {
+     "gcat_launches": 12,
+     "gcat_objects": 93
+    },
+    "status": "ok",
     "task": "gcat"
    }
   ]
  },
  "last_success": {
-  "gcat": "2026-11-24T10:09:49+00:00",
-  "gp_current:1981-043": "2026-12-01T02:46:39+00:00",
-  "gp_current:1988-078": "2026-12-01T02:46:39+00:00",
-  "gp_current:2014-058": "2026-12-01T02:46:39+00:00",
-  "gp_current:2025-112": "2026-12-01T02:46:39+00:00",
-  "gp_current:2025-271": "2026-12-01T02:46:39+00:00",
-  "gp_current:2026-195": "2026-12-01T02:46:39+00:00",
-  "gp_decaying": "2026-12-01T02:46:39+00:00",
-  "gp_first:1981-043": "2026-11-30T08:46:08+00:00",
-  "gp_first:1988-078": "2026-11-30T08:46:08+00:00",
-  "gp_first:2014-058": "2026-11-30T08:46:08+00:00",
-  "gp_first:2025-112": "2026-11-30T08:46:08+00:00",
-  "gp_first:2025-271": "2026-11-30T08:46:08+00:00",
-  "gp_first:2026-195": "2026-11-30T08:46:08+00:00",
-  "gp_last:1981-043": "2026-11-30T08:46:08+00:00",
-  "gp_last:1988-078": "2026-11-30T08:46:08+00:00",
-  "gp_last:2014-058": "2026-11-30T08:46:08+00:00",
-  "gp_last:2025-112": "2026-11-30T08:46:08+00:00",
-  "gp_last:2025-271": "2026-11-30T08:46:08+00:00",
-  "gp_last:2026-195": "2026-11-30T08:46:08+00:00",
+  "gcat": "2026-12-02T03:12:08+00:00",
+  "gp_current:1981-043": "2026-12-02T03:12:08+00:00",
+  "gp_current:1988-078": "2026-12-02T03:12:08+00:00",
+  "gp_current:2014-058": "2026-12-02T03:12:08+00:00",
+  "gp_current:2025-112": "2026-12-02T03:12:08+00:00",
+  "gp_current:2025-271": "2026-12-02T03:12:08+00:00",
+  "gp_current:2026-195": "2026-12-02T03:12:08+00:00",
+  "gp_decaying": "2026-12-02T03:12:08+00:00",
+  "gp_first:1981-043": "2026-12-02T03:12:08+00:00",
+  "gp_first:1988-078": "2026-12-02T03:12:08+00:00",
+  "gp_first:2014-058": "2026-12-02T03:12:08+00:00",
+  "gp_first:2025-112": "2026-12-02T03:12:08+00:00",
+  "gp_first:2025-271": "2026-12-02T03:12:08+00:00",
+  "gp_first:2026-195": "2026-12-02T03:12:08+00:00",
+  "gp_last:1981-043": "2026-12-02T03:12:08+00:00",
+  "gp_last:1988-078": "2026-12-02T03:12:08+00:00",
+  "gp_last:2014-058": "2026-12-02T03:12:08+00:00",
+  "gp_last:2025-112": "2026-12-02T03:12:08+00:00",
+  "gp_last:2025-271": "2026-12-02T03:12:08+00:00",
+  "gp_last:2026-195": "2026-12-02T03:12:08+00:00",
   "reentry_backfill": "2026-11-06T07:04:27+00:00",
-  "satcat:1981-043": "2026-11-30T08:46:08+00:00",
-  "satcat:1988-078": "2026-11-30T08:46:08+00:00",
-  "satcat:2014-058": "2026-11-30T08:46:08+00:00",
-  "satcat:2025-112": "2026-11-30T08:46:08+00:00",
-  "satcat:2025-271": "2026-11-30T08:46:08+00:00",
-  "satcat:2026-195": "2026-11-30T08:46:08+00:00",
-  "satcat_full": "2026-12-01T02:46:39+00:00",
-  "space_weather": "2026-12-01T02:46:39+00:00",
-  "swpc": "2026-12-01T02:46:39+00:00"
+  "satcat:1981-043": "2026-12-02T03:12:08+00:00",
+  "satcat:1988-078": "2026-12-02T03:12:08+00:00",
+  "satcat:2014-058": "2026-12-02T03:12:08+00:00",
+  "satcat:2025-112": "2026-12-02T03:12:08+00:00",
+  "satcat:2025-271": "2026-12-02T03:12:08+00:00",
+  "satcat:2026-195": "2026-12-02T03:12:08+00:00",
+  "satcat_full": "2026-12-02T03:12:08+00:00",
+  "space_weather": "2026-12-02T03:12:08+00:00",
+  "swpc": "2026-12-02T03:12:08+00:00"
  },
  "runs": [
-  {
-   "network_calls": 14,
-   "rows_new": {
-    "f107_live": 2,
-    "gp_elements": 112,
-    "kp_live": 5
-   },
-   "run_id": "20261102T215045Z-c608ba",
-   "started_at": "2026-11-02T21:50:45+00:00",
-   "status": "partial"
-  },
   {
    "network_calls": 34,
    "rows_new": {
@@ -1046,6 +1093,21 @@
    },
    "run_id": "20261201T024639Z-a37c9e",
    "started_at": "2026-12-01T02:46:39+00:00",
+   "status": "partial"
+  },
+  {
+   "network_calls": 34,
+   "rows_new": {
+    "f107_live": 3,
+    "gcat_launches": 12,
+    "gcat_objects": 93,
+    "gp_elements": 142,
+    "kp_live": 9,
+    "satcat": 21,
+    "space_weather": 2
+   },
+   "run_id": "20261202T031208Z-8177c0",
+   "started_at": "2026-12-02T03:12:08+00:00",
    "status": "partial"
   }
  ]
