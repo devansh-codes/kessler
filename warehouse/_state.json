@@ -110,80 +110,61 @@
   "2026-239",
   "2008-011",
   "2026-056",
-  "2026-009"
+  "2026-009",
+  "2026-191"
  ],
  "backfill_remaining": 266,
  "backfill_requests": {
-  "2026-12-12": 2
+  "2026-12-13": 2
  },
  "gcat_release": "1.8.9",
  "last_run": {
-  "network_calls": 32,
+  "network_calls": 12,
   "rows_new": {
    "f107_live": 3,
-   "gp_elements": 190,
-   "kp_live": 6,
-   "satcat": 82,
-   "space_weather": 2
+   "gp_elements": 197,
+   "kp_live": 6
   },
-  "run_id": "20261212T094847Z-4e841c",
-  "started_at": "2026-12-12T09:48:47+00:00",
+  "run_id": "20261213T044454Z-d8e87a",
+  "started_at": "2026-12-13T04:44:54+00:00",
   "status": "partial",
   "tasks": [
    {
     "rows_new": {
-     "gp_elements": 14
+     "gp_elements": 17
     },
     "status": "ok",
     "task": "gp_current:1988-078"
    },
    {
-    "rows_new": {
-     "gp_elements": 0
-    },
-    "status": "ok",
+    "status": "skipped (not due)",
     "task": "gp_first:1988-078"
    },
    {
-    "rows_new": {
-     "gp_elements": 0
-    },
-    "status": "ok",
+    "status": "skipped (not due)",
     "task": "gp_last:1988-078"
    },
    {
-    "rows_new": {
-     "satcat": 0
-    },
-    "status": "ok",
+    "status": "skipped (not due)",
     "task": "satcat:1988-078"
    },
    {
     "rows_new": {
-     "gp_elements": 8
+     "gp_elements": 7
     },
     "status": "ok",
     "task": "gp_current:1981-043"
    },
    {
-    "rows_new": {
-     "gp_elements": 0
-    },
-    "status": "ok",
+    "status": "skipped (not due)",
     "task": "gp_first:1981-043"
    },
    {
-    "rows_new": {
-     "gp_elements": 0
-    },
-    "status": "ok",
+    "status": "skipped (not due)",
     "task": "gp_last:1981-043"
    },
    {
-    "rows_new": {
-     "satcat": 0
-    },
-    "status": "ok",
+    "status": "skipped (not due)",
     "task": "satcat:1981-043"
    },
    {
@@ -194,24 +175,15 @@
     "task": "gp_current:2025-112"
    },
    {
-    "rows_new": {
-     "gp_elements": 0
-    },
-    "status": "ok",
+    "status": "skipped (not due)",
     "task": "gp_first:2025-112"
    },
    {
-    "rows_new": {
-     "gp_elements": 0
-    },
-    "status": "ok",
+    "status": "skipped (not due)",
     "task": "gp_last:2025-112"
    },
    {
-    "rows_new": {
-     "satcat": 0
-    },
-    "status": "ok",
+    "status": "skipped (not due)",
     "task": "satcat:2025-112"
    },
    {
@@ -222,101 +194,68 @@
     "task": "gp_current:2026-195"
    },
    {
-    "rows_new": {
-     "gp_elements": 0
-    },
-    "status": "ok",
+    "status": "skipped (not due)",
     "task": "gp_first:2026-195"
    },
    {
-    "rows_new": {
-     "gp_elements": 0
-    },
-    "status": "ok",
+    "status": "skipped (not due)",
     "task": "gp_last:2026-195"
    },
    {
-    "rows_new": {
-     "satcat": 0
-    },
-    "status": "ok",
+    "status": "skipped (not due)",
     "task": "satcat:2026-195"
    },
    {
     "rows_new": {
-     "gp_elements": 23
+     "gp_elements": 26
     },
     "status": "ok",
     "task": "gp_current:2025-271"
    },
    {
-    "rows_new": {
-     "gp_elements": 0
-    },
-    "status": "ok",
+    "status": "skipped (not due)",
     "task": "gp_first:2025-271"
    },
    {
-    "rows_new": {
-     "gp_elements": 0
-    },
-    "status": "ok",
+    "status": "skipped (not due)",
     "task": "gp_last:2025-271"
    },
    {
-    "rows_new": {
-     "satcat": 0
-    },
-    "status": "ok",
+    "status": "skipped (not due)",
     "task": "satcat:2025-271"
    },
    {
     "rows_new": {
-     "gp_elements": 3
+     "gp_elements": 4
     },
     "status": "ok",
     "task": "gp_current:2014-058"
    },
    {
-    "rows_new": {
-     "gp_elements": 0
-    },
-    "status": "ok",
+    "status": "skipped (not due)",
     "task": "gp_first:2014-058"
    },
    {
-    "rows_new": {
-     "gp_elements": 0
-    },
-    "status": "ok",
+    "status": "skipped (not due)",
     "task": "gp_last:2014-058"
    },
    {
-    "rows_new": {
-     "satcat": 0
-    },
-    "status": "ok",
+    "status": "skipped (not due)",
     "task": "satcat:2014-058"
    },
    {
     "rows_new": {
-     "gp_elements": 110
+     "gp_elements": 111
     },
     "status": "ok",
     "task": "gp_decaying"
    },
    {
-    "rows_new": {
-     "satcat": 82
-    },
-    "status": "ok",
+    "status": "skipped (not due)",
     "task": "satcat_full"
    },
    {
-    "rows_new": {
-     "space_weather": 2
-    },
-    "status": "ok",
+    "status": "skipped (not due)",
     "task": "space_weather"
    },
    {
@@ -340,13 +279,13 @@
  },
  "last_success": {
   "gcat": "2026-12-09T11:45:11+00:00",
-  "gp_current:1981-043": "2026-12-12T09:48:47+00:00",
-  "gp_current:1988-078": "2026-12-12T09:48:47+00:00",
-  "gp_current:2014-058": "2026-12-12T09:48:47+00:00",
-  "gp_current:2025-112": "2026-12-12T09:48:47+00:00",
-  "gp_current:2025-271": "2026-12-12T09:48:47+00:00",
-  "gp_current:2026-195": "2026-12-12T09:48:47+00:00",
-  "gp_decaying": "2026-12-12T09:48:47+00:00",
+  "gp_current:1981-043": "2026-12-13T04:44:54+00:00",
+  "gp_current:1988-078": "2026-12-13T04:44:54+00:00",
+  "gp_current:2014-058": "2026-12-13T04:44:54+00:00",
+  "gp_current:2025-112": "2026-12-13T04:44:54+00:00",
+  "gp_current:2025-271": "2026-12-13T04:44:54+00:00",
+  "gp_current:2026-195": "2026-12-13T04:44:54+00:00",
+  "gp_decaying": "2026-12-13T04:44:54+00:00",
   "gp_first:1981-043": "2026-12-12T09:48:47+00:00",
   "gp_first:1988-078": "2026-12-12T09:48:47+00:00",
   "gp_first:2014-058": "2026-12-12T09:48:47+00:00",
@@ -368,20 +307,9 @@
   "satcat:2026-195": "2026-12-12T09:48:47+00:00",
   "satcat_full": "2026-12-12T09:48:47+00:00",
   "space_weather": "2026-12-12T09:48:47+00:00",
-  "swpc": "2026-12-12T09:48:47+00:00"
+  "swpc": "2026-12-13T04:44:54+00:00"
  },
  "runs": [
-  {
-   "network_calls": 10,
-   "rows_new": {
-    "f107_live": 2,
-    "gp_elements": 154,
-    "kp_live": 5
-   },
-   "run_id": "20261109T223358Z-59174d",
-   "started_at": "2026-11-09T22:33:58+00:00",
-   "status": "partial"
-  },
   {
    "network_calls": 36,
    "rows_new": {
@@ -1108,6 +1036,17 @@
    },
    "run_id": "20261212T094847Z-4e841c",
    "started_at": "2026-12-12T09:48:47+00:00",
+   "status": "partial"
+  },
+  {
+   "network_calls": 12,
+   "rows_new": {
+    "f107_live": 3,
+    "gp_elements": 197,
+    "kp_live": 6
+   },
+   "run_id": "20261213T044454Z-d8e87a",
+   "started_at": "2026-12-13T04:44:54+00:00",
    "status": "partial"
   }
  ]
