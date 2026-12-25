@@ -118,215 +118,131 @@
  "backfill_requests": {},
  "gcat_release": "1.8.9",
  "last_run": {
-  "network_calls": 30,
+  "network_calls": 3,
   "rows_new": {
-   "f107_live": 2,
-   "gp_elements": 261,
-   "kp_live": 4,
-   "satcat": 4,
-   "space_weather": 2
+   "f107_live": 0,
+   "kp_live": 4
   },
-  "run_id": "20261225T063601Z-972ead",
-  "started_at": "2026-12-25T06:36:01+00:00",
+  "run_id": "20261225T185317Z-ed7691",
+  "started_at": "2026-12-25T18:53:17+00:00",
   "status": "partial",
   "tasks": [
    {
-    "rows_new": {
-     "gp_elements": 18
-    },
-    "status": "ok",
+    "error": "transport error: ConnectTimeout('timed out') [None] https://celestrak.org/NORAD/elements/gp.php?INTDES=1988-078&FORMAT=CSV",
+    "status": "error",
     "task": "gp_current:1988-078"
    },
    {
-    "rows_new": {
-     "gp_elements": 0
-    },
-    "status": "ok",
+    "status": "skipped (not due)",
     "task": "gp_first:1988-078"
    },
    {
-    "rows_new": {
-     "gp_elements": 0
-    },
-    "status": "ok",
+    "status": "skipped (not due)",
     "task": "gp_last:1988-078"
    },
    {
-    "rows_new": {
-     "satcat": 0
-    },
-    "status": "ok",
+    "status": "skipped (not due)",
     "task": "satcat:1988-078"
    },
    {
-    "rows_new": {
-     "gp_elements": 12
-    },
-    "status": "ok",
+    "status": "skipped (host stopped after error)",
     "task": "gp_current:1981-043"
    },
    {
-    "rows_new": {
-     "gp_elements": 0
-    },
-    "status": "ok",
+    "status": "skipped (not due)",
     "task": "gp_first:1981-043"
    },
    {
-    "rows_new": {
-     "gp_elements": 0
-    },
-    "status": "ok",
+    "status": "skipped (not due)",
     "task": "gp_last:1981-043"
    },
    {
-    "rows_new": {
-     "satcat": 0
-    },
-    "status": "ok",
+    "status": "skipped (not due)",
     "task": "satcat:1981-043"
    },
    {
-    "rows_new": {
-     "gp_elements": 19
-    },
-    "status": "ok",
+    "status": "skipped (host stopped after error)",
     "task": "gp_current:2025-112"
    },
    {
-    "rows_new": {
-     "gp_elements": 0
-    },
-    "status": "ok",
+    "status": "skipped (not due)",
     "task": "gp_first:2025-112"
    },
    {
-    "rows_new": {
-     "gp_elements": 0
-    },
-    "status": "ok",
+    "status": "skipped (not due)",
     "task": "gp_last:2025-112"
    },
    {
-    "rows_new": {
-     "satcat": 0
-    },
-    "status": "ok",
+    "status": "skipped (not due)",
     "task": "satcat:2025-112"
    },
    {
-    "rows_new": {
-     "gp_elements": 8
-    },
-    "status": "ok",
+    "status": "skipped (host stopped after error)",
     "task": "gp_current:2026-195"
    },
    {
-    "rows_new": {
-     "gp_elements": 0
-    },
-    "status": "ok",
+    "status": "skipped (not due)",
     "task": "gp_first:2026-195"
    },
    {
-    "rows_new": {
-     "gp_elements": 0
-    },
-    "status": "ok",
+    "status": "skipped (not due)",
     "task": "gp_last:2026-195"
    },
    {
-    "rows_new": {
-     "satcat": 0
-    },
-    "status": "ok",
+    "status": "skipped (not due)",
     "task": "satcat:2026-195"
    },
    {
-    "rows_new": {
-     "gp_elements": 26
-    },
-    "status": "ok",
+    "status": "skipped (host stopped after error)",
     "task": "gp_current:2025-271"
    },
    {
-    "rows_new": {
-     "gp_elements": 0
-    },
-    "status": "ok",
+    "status": "skipped (not due)",
     "task": "gp_first:2025-271"
    },
    {
-    "rows_new": {
-     "gp_elements": 0
-    },
-    "status": "ok",
+    "status": "skipped (not due)",
     "task": "gp_last:2025-271"
    },
    {
-    "rows_new": {
-     "satcat": 0
-    },
-    "status": "ok",
+    "status": "skipped (not due)",
     "task": "satcat:2025-271"
    },
    {
-    "rows_new": {
-     "gp_elements": 3
-    },
-    "status": "ok",
+    "status": "skipped (host stopped after error)",
     "task": "gp_current:2014-058"
    },
    {
-    "rows_new": {
-     "gp_elements": 0
-    },
-    "status": "ok",
+    "status": "skipped (not due)",
     "task": "gp_first:2014-058"
    },
    {
-    "rows_new": {
-     "gp_elements": 0
-    },
-    "status": "ok",
+    "status": "skipped (not due)",
     "task": "gp_last:2014-058"
    },
    {
-    "rows_new": {
-     "satcat": 0
-    },
-    "status": "ok",
+    "status": "skipped (not due)",
     "task": "satcat:2014-058"
    },
    {
-    "rows_new": {
-     "gp_elements": 175
-    },
-    "status": "ok",
+    "status": "skipped (host stopped after error)",
     "task": "gp_decaying"
    },
    {
-    "rows_new": {
-     "satcat": 4
-    },
-    "status": "ok",
+    "status": "skipped (not due)",
     "task": "satcat_full"
    },
    {
-    "rows_new": {
-     "space_weather": 2
-    },
-    "status": "ok",
+    "status": "skipped (not due)",
     "task": "space_weather"
    },
    {
-    "error": "non-200 response; stopping (no retry) [404] https://celestrak.org/NORAD/elements/gp-last.php?INTDES=2026-130&FORMAT=CSV",
-    "status": "error",
+    "status": "skipped (host stopped after error)",
     "task": "reentry_backfill"
    },
    {
     "rows_new": {
-     "f107_live": 2,
+     "f107_live": 0,
      "kp_live": 4
     },
     "status": "ok",
@@ -368,22 +284,9 @@
   "satcat:2026-195": "2026-12-25T06:36:01+00:00",
   "satcat_full": "2026-12-25T06:36:01+00:00",
   "space_weather": "2026-12-25T06:36:01+00:00",
-  "swpc": "2026-12-25T06:36:01+00:00"
+  "swpc": "2026-12-25T18:53:17+00:00"
  },
  "runs": [
-  {
-   "network_calls": 12,
-   "rows_new": {
-    "f107_live": 3,
-    "gp_elements": 121,
-    "kp_live": 6,
-    "satcat": 35,
-    "space_weather": 1
-   },
-   "run_id": "20261124T000745Z-897c2e",
-   "started_at": "2026-11-24T00:07:45+00:00",
-   "status": "partial"
-  },
   {
    "network_calls": 32,
    "rows_new": {
@@ -1100,6 +1003,16 @@
    },
    "run_id": "20261225T063601Z-972ead",
    "started_at": "2026-12-25T06:36:01+00:00",
+   "status": "partial"
+  },
+  {
+   "network_calls": 3,
+   "rows_new": {
+    "f107_live": 0,
+    "kp_live": 4
+   },
+   "run_id": "20261225T185317Z-ed7691",
+   "started_at": "2026-12-25T18:53:17+00:00",
    "status": "partial"
   }
  ]
